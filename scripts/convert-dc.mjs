@@ -85,6 +85,17 @@ function convert(raw, active) {
     );
   }
 
+  if (active === 'gallery') {
+    body = body.replace(
+      /<section style="max-width:1240px;margin:0 auto;padding:0 clamp\(20px,5vw,56px\) clamp\(64px,8vw,110px\);display:grid;grid-template-columns:repeat\(auto-fit,minmax\(300px,1fr\)\);gap:clamp\(20px,3vw,36px\)">/,
+      '<section class="gallery-grid" style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px) clamp(64px,8vw,110px)">'
+    );
+    body = body.replace(
+      /<figure style="margin:0">\s*<img src="(\/assets\/[^"]+)" alt="([^"]*)" style="width:100%;aspect-ratio:3\/4;object-fit:cover;border-radius:2px">/g,
+      '<figure><div class="gallery-photo"><img src="$1" width="1200" height="1600" alt="$2"></div>'
+    );
+  }
+
   const scripts = active === 'contact'
     ? '    <script type="module" src="/src/main.js"></script>\n    <script type="module" src="/src/contact.js"></script>'
     : '    <script type="module" src="/src/main.js"></script>';
