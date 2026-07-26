@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>J&amp;S Excavation LLC — Septic Installation in Kingman &amp; Golden Valley, AZ</title>
+<meta name="description" content="Family-run septic system installation, tank replacement, perc tests, leach fields, and site prep across Kingman, Golden Valley, and Mohave County, AZ. Permits handled.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#FAF6EF;color:#17120E;font-family:"Instrument Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:#9C3F1B;text-decoration-thickness:1px;text-underline-offset:3px}
+  a:hover{color:#17120E}
+  details summary::-webkit-details-marker{display:none}
+  details[open] .faq-plus{transform:rotate(45deg)}
+</style>
+</helmet>
+
+<div style="background:#FAF6EF">
+
+<div style="background:#14100C;color:#EFE7DA;font-family:'DM Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase">
+  <div style="max-width:1240px;margin:0 auto;padding:10px clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center">
+    <span style="color:#E4A11B">Mohave County, AZ</span>
+    <span style="color:#8C8275">Licensed &amp; insured — [license # placeholder]</span>
+    <a href="tel:19284997232" style="margin-left:auto;color:#EFE7DA;text-decoration:none">1-928-499-7232</a>
+  </div>
+</div>
+
+<header style="position:sticky;top:0;z-index:50;background:rgba(250,246,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(23,18,14,.14)">
+  <div style="max-width:1240px;margin:0 auto;padding:12px clamp(20px,5vw,56px);display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center">
+    <a href="index.dc.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:#17120E;margin-right:auto">
+      <img src="assets/logo-black.png" alt="J&amp;S Excavation LLC" style="width:100px;height:100px">
+      <span style="display:flex;flex-direction:column;line-height:1.05">
+        <b style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.015em;text-transform:uppercase">J&amp;S Excavation</b>
+        <span style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#6B6154;margin-top:3px">Septic &amp; Sitework</span>
+      </span>
+    </a>
+    <nav style="display:flex;flex-wrap:wrap;gap:22px;align-items:center;font-size:15px">
+      <a href="index.dc.html" style="text-decoration:none;color:#17120E;font-weight:600">Home</a>
+      <a href="services.dc.html" style="text-decoration:none;color:#6B6154">Services</a>
+      <a href="gallery.dc.html" style="text-decoration:none;color:#6B6154">Our Work</a>
+      <a href="contact.dc.html" style="text-decoration:none;color:#6B6154">Contact</a>
+    </nav>
+    <a href="contact.dc.html" style="background:#E4A11B;color:#14100C;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.02em;padding:13px 20px;border-radius:2px;text-decoration:none" style-hover="background:#F2B033">Book a site visit</a>
+  </div>
+</header>
+
+<sc-if value="{{ showBookingNotice }}" hint-placeholder-val="{{ true }}">
+  <div style="background:#EDE4D5;border-bottom:1px solid rgba(23,18,14,.14)">
+    <div style="max-width:1240px;margin:0 auto;padding:10px clamp(20px,5vw,56px);font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#5A5145">
+      Now booking installs — call for current lead time
+    </div>
+  </div>
+</sc-if>
+
+<section style="max-width:1240px;margin:0 auto;padding:clamp(44px,7vw,88px) clamp(20px,5vw,56px) 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:clamp(32px,5vw,64px);align-items:end">
+  <div>
+    <span style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9C3F1B;display:block;margin-bottom:22px">Kingman · Golden Valley · Mohave County</span>
+    <h1 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(42px,7.6vw,92px);line-height:.9;letter-spacing:-.025em;margin:0;max-width:12ch;text-wrap:balance">Your septic, done right the first time</h1>
+    <p style="font-size:clamp(17px,2vw,21px);line-height:1.5;color:#6B6154;max-width:52ch;margin:26px 0 0">We're a family outfit out of Golden Valley. New septic systems, tank replacements, perc tests, and the dirt work that goes with them — permits and inspections handled start to finish.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:32px">
+      <a href="contact.dc.html" style="background:#E4A11B;color:#14100C;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:17px;text-transform:uppercase;letter-spacing:.02em;padding:17px 30px;border-radius:2px;text-decoration:none" style-hover="background:#F2B033">Book a site visit</a>
+      <a href="tel:19284997232" style="color:#17120E;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:17px;text-transform:uppercase;letter-spacing:.02em;padding:17px 26px;border-radius:2px;text-decoration:none;box-shadow:inset 0 0 0 1.5px rgba(23,18,14,.2)" style-hover="box-shadow:inset 0 0 0 1.5px #17120E">1-928-499-7232</a>
+    </div>
+    <p style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6B6154;margin:22px 0 0">Free on-site estimates — no charge to look</p>
+  </div>
+  <figure style="margin:0;position:relative">
+    <img src="assets/job-tank.jpg" alt="A new concrete septic tank set and backfilled on a Mohave County lot" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px">
+    <figcaption style="position:absolute;left:0;bottom:0;background:#14100C;color:#EFE7DA;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:10px 16px">1,250 gal tank set · Golden Valley, AZ</figcaption>
+  </figure>
+</section>
+
+<section style="margin-top:clamp(44px,6vw,80px);border-top:1px solid rgba(23,18,14,.14);border-bottom:1px solid rgba(23,18,14,.14)">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(36px,5vw,56px) clamp(20px,5vw,56px) 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px clamp(24px,4vw,56px);align-items:end">
+    <div>
+      <span style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9C3F1B;display:block;margin-bottom:16px">Section view</span>
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(26px,3.6vw,42px);line-height:.96;letter-spacing:-.02em;margin:0">What's actually going in the ground</h2>
+    </div>
+    <p style="color:#6B6154;margin:0;max-width:48ch">House to tank, tank to distribution box, box to the disposal field — all of it sized to your soil and buried below grade. Here's the same system you'll never see again after backfill.</p>
+  </div>
+  <div style="max-width:1240px;margin:clamp(28px,4vw,44px) auto 0;padding:0 clamp(20px,5vw,56px) clamp(36px,5vw,56px)">
+    <svg viewBox="0 0 1600 520" role="img" aria-label="Cross-section of a residential septic system: house, sewer line, two-compartment tank with risers, distribution box, and gravel disposal trench, shown through soil horizons" style="width:100%;height:auto;display:block;border-radius:2px">
+      <defs>
+        <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+          <line x1="0" y1="0" x2="0" y2="14" stroke="#14100C" stroke-opacity=".07" stroke-width="7"></line>
+        </pattern>
+        <pattern id="gravel" width="22" height="22" patternUnits="userSpaceOnUse">
+          <circle cx="6" cy="6" r="3.2" fill="#14100C" fill-opacity=".22"></circle>
+          <circle cx="17" cy="15" r="2.4" fill="#14100C" fill-opacity=".18"></circle>
+        </pattern>
+      </defs>
+
+      <rect x="0" y="0" width="1600" height="150" fill="#DFE6E4"></rect>
+      <rect x="0" y="150" width="1600" height="36" fill="#33291E"></rect>
+      <rect x="0" y="186" width="1600" height="150" fill="#C1873C"></rect>
+      <rect x="0" y="336" width="1600" height="96" fill="#96522E"></rect>
+      <rect x="0" y="432" width="1600" height="88" fill="#6C685F"></rect>
+      <rect x="0" y="150" width="1600" height="370" fill="url(#hatch)"></rect>
+      <line x1="0" y1="150" x2="1600" y2="150" stroke="#14100C" stroke-width="3"></line>
+      <line x1="0" y1="432" x2="1600" y2="432" stroke="#14100C" stroke-width="2" stroke-dasharray="12 10" stroke-opacity=".5"></line>
+
+      <text x="30" y="176" font-family="'DM Mono',monospace" font-size="19" letter-spacing="3" fill="#D8CFC0">O</text>
+      <text x="30" y="270" font-family="'DM Mono',monospace" font-size="19" letter-spacing="3" fill="#3A2A14">B</text>
+      <text x="30" y="392" font-family="'DM Mono',monospace" font-size="19" letter-spacing="3" fill="#33190C">C</text>
+      <text x="30" y="486" font-family="'DM Mono',monospace" font-size="19" letter-spacing="3" fill="#EFE7DA">R</text>
+      <text x="132" y="142" font-family="'DM Mono',monospace" font-size="19" letter-spacing="3" fill="#3F3A33">GRADE</text>
+
+      <polygon points="96,74 210,14 324,74" fill="#FAF6EF" stroke="#14100C" stroke-width="4" stroke-linejoin="round"></polygon>
+      <rect x="120" y="72" width="180" height="78" fill="#FAF6EF" stroke="#14100C" stroke-width="4"></rect>
+      <rect x="252" y="26" width="24" height="42" fill="#14100C"></rect>
+      <rect x="176" y="102" width="42" height="48" fill="#3F3025"></rect>
+
+      <path d="M209 150 L209 214 L604 214" fill="none" stroke="#E4A11B" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"></path>
+
+      <rect x="604" y="196" width="336" height="216" rx="5" fill="#EDE4D5" stroke="#14100C" stroke-width="4"></rect>
+      <rect x="612" y="290" width="156" height="114" fill="#A8B6AC"></rect>
+      <rect x="776" y="290" width="156" height="114" fill="#A8B6AC"></rect>
+      <line x1="772" y1="196" x2="772" y2="412" stroke="#14100C" stroke-width="4"></line>
+      <rect x="640" y="152" width="58" height="46" fill="#EDE4D5" stroke="#14100C" stroke-width="4"></rect>
+      <rect x="844" y="152" width="58" height="46" fill="#EDE4D5" stroke="#14100C" stroke-width="4"></rect>
+
+      <path d="M940 262 L1046 262" fill="none" stroke="#E4A11B" stroke-width="11" stroke-linecap="round"></path>
+      <rect x="1046" y="228" width="78" height="70" rx="4" fill="#EDE4D5" stroke="#14100C" stroke-width="4"></rect>
+      <path d="M1124 262 L1560 262" fill="none" stroke="#E4A11B" stroke-width="11" stroke-linecap="round"></path>
+
+      <rect x="1176" y="216" width="384" height="122" fill="#D6D0C2" stroke="#14100C" stroke-width="3"></rect>
+      <rect x="1176" y="216" width="384" height="122" fill="url(#gravel)"></rect>
+      <line x1="1236" y1="278" x2="1236" y2="322" stroke="#14100C" stroke-width="4" stroke-opacity=".65"></line>
+      <line x1="1316" y1="278" x2="1316" y2="322" stroke="#14100C" stroke-width="4" stroke-opacity=".65"></line>
+      <line x1="1396" y1="278" x2="1396" y2="322" stroke="#14100C" stroke-width="4" stroke-opacity=".65"></line>
+      <line x1="1476" y1="278" x2="1476" y2="322" stroke="#14100C" stroke-width="4" stroke-opacity=".65"></line>
+
+      <text x="604" y="450" font-family="'DM Mono',monospace" font-size="21" letter-spacing="2.5" fill="#EFE7DA">1,250 GAL · 2 COMPARTMENT</text>
+      <text x="1046" y="336" font-family="'DM Mono',monospace" font-size="21" letter-spacing="2.5" fill="#33190C">D-BOX</text>
+      <text x="1176" y="378" font-family="'DM Mono',monospace" font-size="21" letter-spacing="2.5" fill="#33190C">GRAVEL TRENCH · LATERALS TO DESIGN</text>
+      <text x="242" y="240" font-family="'DM Mono',monospace" font-size="21" letter-spacing="2.5" fill="#3A2A14">SEWER LINE</text>
+    </svg>
+    <div style="display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:18px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#6B6154">
+      <span style="display:flex;align-items:center;gap:8px"><span style="width:22px;height:5px;background:#E4A11B;display:inline-block"></span>Effluent line</span>
+      <span>O · topsoil</span>
+      <span>B · subsoil</span>
+      <span>C · caliche</span>
+      <span>R · bedrock</span>
+      <span style="margin-left:auto">Schematic — not to scale</span>
+    </div>
+  </div>
+</section>
+
+<section style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,72px) clamp(20px,5vw,56px) clamp(56px,7vw,96px)">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:rgba(23,18,14,.14);border-top:1px solid rgba(23,18,14,.14);border-bottom:1px solid rgba(23,18,14,.14)">
+    <div style="background:#FAF6EF;padding:22px 22px 22px 0">
+      <b style="display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:30px;line-height:1.05">[ XX ]</b>
+      <span style="color:#6B6154;font-size:14px">Years in Mohave County</span>
+    </div>
+    <div style="background:#FAF6EF;padding:22px">
+      <b style="display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:30px;line-height:1.05">[ XXX ]</b>
+      <span style="color:#6B6154;font-size:14px">Systems installed</span>
+    </div>
+    <div style="background:#FAF6EF;padding:22px">
+      <b style="display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:30px;line-height:1.05">ROC [ #### ]</b>
+      <span style="color:#6B6154;font-size:14px">Licensed, bonded, insured</span>
+    </div>
+    <div style="background:#FAF6EF;padding:22px">
+      <b style="display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:30px;line-height:1.05">Family run</b>
+      <span style="color:#6B6154;font-size:14px">Josh on every job site</span>
+    </div>
+  </div>
+  <p style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#9C3F1B;margin:14px 0 0">Bracketed figures are placeholders — send us the real numbers</p>
+</section>
+
+<section id="services" style="background:#EDE4D5;padding:clamp(64px,8vw,110px) 0">
+  <div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px)">
+    <span style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9C3F1B;display:block;margin-bottom:20px">What we do</span>
+    <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(30px,4.6vw,54px);line-height:.95;letter-spacing:-.02em;margin:0;max-width:18ch">Septic first. Dirt work to match.</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1px;background:rgba(23,18,14,.16);margin-top:clamp(36px,5vw,56px);border:1px solid rgba(23,18,14,.16)">
+      <div style="background:#EDE4D5;padding:30px 28px">
+        <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;color:#8A8073">01</span>
+        <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;margin:10px 0 8px">New septic installation</h3>
+        <p style="color:#5A5145;font-size:16px;margin:0">Full conventional and alternative systems — design, permit, tank, and leach field. Sized to your household and your soil.</p>
+      </div>
+      <div style="background:#EDE4D5;padding:30px 28px">
+        <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;color:#8A8073">02</span>
+        <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;margin:10px 0 8px">Septic tank replacement</h3>
+        <p style="color:#5A5145;font-size:16px;margin:0">Old steel tank rusting out or a cracked lid? We pull it, set a new concrete tank, and tie the lines back in.</p>
+      </div>
+      <div style="background:#EDE4D5;padding:30px 28px">
+        <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;color:#8A8073">03</span>
+        <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;margin:10px 0 8px">Leach field install &amp; repair</h3>
+        <p style="color:#5A5145;font-size:16px;margin:0">Chamber and gravel-trench disposal fields, plus repairs when an old field stops taking water.</p>
+      </div>
+      <div style="background:#EDE4D5;padding:30px 28px">
+        <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;color:#8A8073">04</span>
+        <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;margin:10px 0 8px">Perc &amp; soil tests</h3>
+        <p style="color:#5A5145;font-size:16px;margin:0">Percolation and soil evaluation for your permit package — the first step on any raw lot in Mohave County.</p>
+      </div>
+      <div style="background:#EDE4D5;padding:30px 28px">
+        <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;color:#8A8073">05</span>
+        <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;margin:10px 0 8px">Site prep &amp; grading</h3>
+        <p style="color:#5A5145;font-size:16px;margin:0">Clearing, building pads, driveways, and drainage — getting a desert lot ready to build on.</p>
+      </div>
+      <div style="background:#EDE4D5;padding:30px 28px">
+        <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;color:#8A8073">06</span>
+        <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;margin:10px 0 8px">Trenching &amp; utilities</h3>
+        <p style="color:#5A5145;font-size:16px;margin:0">Electric, gas, and conduit trenches dug to depth, bedded, and backfilled clean.</p>
+      </div>
+      <div style="background:#EDE4D5;padding:30px 28px">
+        <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;color:#8A8073">07</span>
+        <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;margin:10px 0 8px">Water &amp; sewer lines</h3>
+        <p style="color:#5A5145;font-size:16px;margin:0">Service lines from the meter or main to the house, including hauled-water tank hookups.</p>
+      </div>
+      <a href="services.dc.html" style="background:#14100C;color:#EFE7DA;padding:30px 28px;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end" style-hover="background:#241C15">
+        <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;color:#E4A11B">Go deeper</span>
+        <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:21px;margin-top:10px">All services, in detail →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="background:#14100C;color:#EFE7DA;padding:clamp(64px,8vw,110px) 0">
+  <div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px)">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:clamp(40px,5vw,64px)">
+      <div>
+        <span style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#E4A11B;display:block;margin-bottom:20px">How an install goes</span>
+        <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(30px,4.6vw,54px);line-height:.95;letter-spacing:-.02em;margin:0">Eight steps, no surprises</h2>
+      </div>
+      <p style="color:#A39889;font-size:clamp(16px,1.8vw,19px);margin:0;max-width:46ch">Most homeowners have never bought a septic system before. Here's exactly what happens, in order, so you know what you're paying for and when.</p>
+    </div>
+
+    <ol style="list-style:none;margin:0;padding:0;display:grid;gap:1px;background:rgba(239,231,218,.18);border-top:1px solid rgba(239,231,218,.18);border-bottom:1px solid rgba(239,231,218,.18)">
+      <li style="background:#14100C;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 32px;padding:26px 0">
+        <div style="display:flex;gap:18px;align-items:baseline">
+          <span style="font-family:'DM Mono',monospace;font-size:12px;color:#E4A11B;letter-spacing:.1em">01</span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;margin:0">Site visit &amp; free estimate</h3>
+        </div>
+        <p style="color:#A39889;font-size:16px;margin:0">We walk the lot with you, look at setbacks, slope, and where the house is going, and write you a fixed price. No charge, no obligation.</p>
+        <sc-if value="{{ showStepMeta }}" hint-placeholder-val="{{ true }}"><span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7A7062">Typically 1 hour on site</span></sc-if>
+      </li>
+      <li style="background:#14100C;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 32px;padding:26px 0">
+        <div style="display:flex;gap:18px;align-items:baseline">
+          <span style="font-family:'DM Mono',monospace;font-size:12px;color:#E4A11B;letter-spacing:.1em">02</span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;margin:0">Perc test &amp; soil evaluation</h3>
+        </div>
+        <p style="color:#A39889;font-size:16px;margin:0">We dig test pits and run the percolation test that tells us how fast your soil takes water. That number sets the size of your disposal field.</p>
+        <sc-if value="{{ showStepMeta }}" hint-placeholder-val="{{ true }}"><span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7A7062">Half a day · required for permit</span></sc-if>
+      </li>
+      <li style="background:#14100C;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 32px;padding:26px 0">
+        <div style="display:flex;gap:18px;align-items:baseline">
+          <span style="font-family:'DM Mono',monospace;font-size:12px;color:#E4A11B;letter-spacing:.1em">03</span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;margin:0">System design</h3>
+        </div>
+        <p style="color:#A39889;font-size:16px;margin:0">Tank size, field length, and layout drawn to match your bedroom count and your perc rate. We handle the engineering coordination when a design needs a stamp.</p>
+        <sc-if value="{{ showStepMeta }}" hint-placeholder-val="{{ true }}"><span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7A7062">Drawn from your perc results</span></sc-if>
+      </li>
+      <li style="background:#14100C;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 32px;padding:26px 0">
+        <div style="display:flex;gap:18px;align-items:baseline">
+          <span style="font-family:'DM Mono',monospace;font-size:12px;color:#E4A11B;letter-spacing:.1em">04</span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;margin:0">Permitting</h3>
+        </div>
+        <p style="color:#A39889;font-size:16px;margin:0">We file the application and shepherd it through the county. You don't stand in line — we do. [Permitting authority &amp; current fees: placeholder.]</p>
+        <sc-if value="{{ showStepMeta }}" hint-placeholder-val="{{ true }}"><span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7A7062">County review time varies</span></sc-if>
+      </li>
+      <li style="background:#14100C;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 32px;padding:26px 0">
+        <div style="display:flex;gap:18px;align-items:baseline">
+          <span style="font-family:'DM Mono',monospace;font-size:12px;color:#E4A11B;letter-spacing:.1em">05</span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;margin:0">Excavation</h3>
+        </div>
+        <p style="color:#A39889;font-size:16px;margin:0">Tank hole dug and leveled to grade, trenches cut to line and depth. This is where a laser and a patient operator earn their keep.</p>
+        <sc-if value="{{ showStepMeta }}" hint-placeholder-val="{{ true }}"><span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7A7062">Day 1 of install</span></sc-if>
+      </li>
+      <li style="background:#14100C;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 32px;padding:26px 0">
+        <div style="display:flex;gap:18px;align-items:baseline">
+          <span style="font-family:'DM Mono',monospace;font-size:12px;color:#E4A11B;letter-spacing:.1em">06</span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;margin:0">Tank set &amp; plumbing</h3>
+        </div>
+        <p style="color:#A39889;font-size:16px;margin:0">Concrete tank craned or hauled in, bedded level, risers and lids set to finish grade, inlet and outlet lines run to the house and the field.</p>
+        <sc-if value="{{ showStepMeta }}" hint-placeholder-val="{{ true }}"><span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7A7062">Same or next day</span></sc-if>
+      </li>
+      <li style="background:#14100C;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 32px;padding:26px 0">
+        <div style="display:flex;gap:18px;align-items:baseline">
+          <span style="font-family:'DM Mono',monospace;font-size:12px;color:#E4A11B;letter-spacing:.1em">07</span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;margin:0">Leach field &amp; inspection</h3>
+        </div>
+        <p style="color:#A39889;font-size:16px;margin:0">Chambers or rock and pipe laid to the design, then the county inspector signs off before anything gets covered. Nothing is buried until it passes.</p>
+        <sc-if value="{{ showStepMeta }}" hint-placeholder-val="{{ true }}"><span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7A7062">Inspection scheduled by us</span></sc-if>
+      </li>
+      <li style="background:#14100C;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 32px;padding:26px 0">
+        <div style="display:flex;gap:18px;align-items:baseline">
+          <span style="font-family:'DM Mono',monospace;font-size:12px;color:#E4A11B;letter-spacing:.1em">08</span>
+          <h3 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:22px;margin:0">Backfill, cleanup &amp; paperwork</h3>
+        </div>
+        <p style="color:#A39889;font-size:16px;margin:0">Everything covered and graded back, the site raked out, and your approved as-built handed over for your records and your lender.</p>
+        <sc-if value="{{ showStepMeta }}" hint-placeholder-val="{{ true }}"><span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7A7062">You keep the final documents</span></sc-if>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section style="max-width:1240px;margin:0 auto;padding:clamp(64px,8vw,110px) clamp(20px,5vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:clamp(32px,5vw,64px);align-items:center">
+  <figure style="margin:0">
+    <img src="assets/job-leachfield.jpg" alt="Leach field chambers being set in a trench" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px">
+    <figcaption style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#6B6154;margin-top:12px">Chamber field going in — Golden Valley</figcaption>
+  </figure>
+  <div>
+    <span style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9C3F1B;display:block;margin-bottom:20px">What neighbors say</span>
+    <blockquote style="margin:0;font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:clamp(22px,2.8vw,32px);line-height:1.2;letter-spacing:-.015em;text-wrap:pretty">“We recently moved to Golden Valley, and after calling around we chose Josh. He is extremely knowledgeable and professional. He took care of all the details, answered our questions, and kept us updated on every step of the process.”</blockquote>
+    <p style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#6B6154;margin:20px 0 0">Homeowner · Golden Valley, AZ</p>
+    <div style="height:1px;background:rgba(23,18,14,.14);margin:34px 0"></div>
+    <p style="color:#5A5145;margin:0;text-wrap:pretty">“The process was very easy — Josh handled everything. He was very clear about the requirements and the cost, and he got the job done quickly. He walked us through the permitting and then handled all of it. From the moment he came on site until the moment the job was done, he provided excellent service.”</p>
+    <p style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#6B6154;margin:14px 0 0">Septic install customer</p>
+  </div>
+</section>
+
+<section id="faq" style="background:#EDE4D5;padding:clamp(64px,8vw,110px) 0">
+  <div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(32px,5vw,64px);align-items:start">
+    <div>
+      <span style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9C3F1B;display:block;margin-bottom:20px">Straight answers</span>
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(30px,4.6vw,54px);line-height:.95;letter-spacing:-.02em;margin:0">Cost, timeline, permits</h2>
+      <p style="color:#5A5145;margin:22px 0 0;max-width:40ch">Still have a question? Call Josh at <a href="tel:19284997232" style="color:#9C3F1B">1-928-499-7232</a>. He answers his own phone.</p>
+    </div>
+    <div style="border-top:1px solid rgba(23,18,14,.16)">
+      <details style="border-bottom:1px solid rgba(23,18,14,.16);padding:20px 0">
+        <summary style="display:flex;gap:16px;align-items:flex-start;cursor:pointer;list-style:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:19px">
+          <span class="faq-plus" style="color:#9C3F1B;transition:transform .2s ease;display:inline-block">+</span>
+          <span>What does a new septic system cost?</span>
+        </summary>
+        <p style="color:#5A5145;margin:14px 0 0;padding-left:32px">It depends on your soil, your bedroom count, and how far the tank sits from the house. A slow perc rate means a bigger field, and a bigger field means more money. We give you one fixed written price after the site visit — no hourly surprises. [Typical price range: placeholder.]</p>
+      </details>
+      <details style="border-bottom:1px solid rgba(23,18,14,.16);padding:20px 0">
+        <summary style="display:flex;gap:16px;align-items:flex-start;cursor:pointer;list-style:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:19px">
+          <span class="faq-plus" style="color:#9C3F1B;transition:transform .2s ease;display:inline-block">+</span>
+          <span>How long does the whole thing take?</span>
+        </summary>
+        <p style="color:#5A5145;margin:14px 0 0;padding-left:32px">The digging is the fast part — most residential installs are two to three days of machine work. The calendar is driven by the perc test and the county permit ahead of it. Call for the current lead time.</p>
+      </details>
+      <details style="border-bottom:1px solid rgba(23,18,14,.16);padding:20px 0">
+        <summary style="display:flex;gap:16px;align-items:flex-start;cursor:pointer;list-style:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:19px">
+          <span class="faq-plus" style="color:#9C3F1B;transition:transform .2s ease;display:inline-block">+</span>
+          <span>Do I have to deal with the permit myself?</span>
+        </summary>
+        <p style="color:#5A5145;margin:14px 0 0;padding-left:32px">No. We prepare and submit the application, schedule the inspections, and hand you the approved paperwork at the end. You sign what needs your signature and that's it. [Permit authority and fee schedule: placeholder.]</p>
+      </details>
+      <details style="border-bottom:1px solid rgba(23,18,14,.16);padding:20px 0">
+        <summary style="display:flex;gap:16px;align-items:flex-start;cursor:pointer;list-style:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:19px">
+          <span class="faq-plus" style="color:#9C3F1B;transition:transform .2s ease;display:inline-block">+</span>
+          <span>What is a perc test, and do I need one?</span>
+        </summary>
+        <p style="color:#5A5145;margin:14px 0 0;padding-left:32px">A percolation test measures how quickly water soaks into your soil. The county requires it before a system can be designed or permitted, so yes — on a raw lot it's the first thing we do.</p>
+      </details>
+      <details style="border-bottom:1px solid rgba(23,18,14,.16);padding:20px 0">
+        <summary style="display:flex;gap:16px;align-items:flex-start;cursor:pointer;list-style:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:19px">
+          <span class="faq-plus" style="color:#9C3F1B;transition:transform .2s ease;display:inline-block">+</span>
+          <span>How do I know if my old system is failing?</span>
+        </summary>
+        <p style="color:#5A5145;margin:14px 0 0;padding-left:32px">Slow drains throughout the house, gurgling, odor near the tank, or a soggy green patch over the field. Any of those, call us before it backs up into the house.</p>
+      </details>
+      <details style="border-bottom:1px solid rgba(23,18,14,.16);padding:20px 0">
+        <summary style="display:flex;gap:16px;align-items:flex-start;cursor:pointer;list-style:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:19px">
+          <span class="faq-plus" style="color:#9C3F1B;transition:transform .2s ease;display:inline-block">+</span>
+          <span>Do you work outside Kingman and Golden Valley?</span>
+        </summary>
+        <p style="color:#5A5145;margin:14px 0 0;padding-left:32px">Those are home base, and we cover the surrounding Mohave County communities. If you're a little further out, call — we'll tell you honestly whether it pencils.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section style="position:relative;background:#14100C">
+  <img src="assets/job-haul.jpg" alt="Backhoe loaded on a trailer at sunset in the Arizona desert" style="width:100%;height:clamp(340px,50vw,540px);object-fit:cover;opacity:.55">
+  <div style="position:absolute;inset:0;display:flex;align-items:center">
+    <div style="max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px);width:100%">
+      <h2 style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800;text-transform:uppercase;font-size:clamp(30px,5.2vw,62px);line-height:.94;letter-spacing:-.02em;margin:0;color:#FAF6EF;max-width:16ch;text-shadow:0 2px 24px rgba(0,0,0,.5)">Let's walk your lot</h2>
+      <p style="color:#E4DBCC;font-size:clamp(16px,1.8vw,19px);max-width:44ch;margin:18px 0 0;text-shadow:0 2px 18px rgba(0,0,0,.6)">Free on-site estimate anywhere in Kingman or Golden Valley. Tell us where the house goes and we'll tell you what it takes.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:30px">
+        <a href="contact.dc.html" style="background:#E4A11B;color:#14100C;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:17px;text-transform:uppercase;letter-spacing:.02em;padding:17px 30px;border-radius:2px;text-decoration:none" style-hover="background:#F2B033">Book a site visit</a>
+        <a href="tel:19284997232" style="color:#FAF6EF;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:17px;text-transform:uppercase;letter-spacing:.02em;padding:17px 26px;border-radius:2px;text-decoration:none;box-shadow:inset 0 0 0 1.5px rgba(250,246,239,.5)" style-hover="box-shadow:inset 0 0 0 1.5px #FAF6EF">1-928-499-7232</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#FAF6EF;border-top:1px solid rgba(23,18,14,.14)">
+  <div style="max-width:1240px;margin:0 auto;padding:clamp(44px,6vw,72px) clamp(20px,5vw,56px);display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:36px">
+    <div>
+      <img src="assets/logo-black.png" alt="J&amp;S Excavation LLC" style="width:132px;height:132px;margin:0 0 18px -6px">
+      <p style="color:#6B6154;font-size:15px;margin:0;max-width:32ch">Family-run septic and excavation contractor serving Kingman, Golden Valley, and Mohave County, Arizona.</p>
+    </div>
+    <div>
+      <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9C3F1B;display:block;margin-bottom:16px">Pages</span>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:15px">
+        <a href="index.dc.html" style="color:#17120E;text-decoration:none">Home</a>
+        <a href="services.dc.html" style="color:#17120E;text-decoration:none">Services</a>
+        <a href="gallery.dc.html" style="color:#17120E;text-decoration:none">Our Work</a>
+        <a href="contact.dc.html" style="color:#17120E;text-decoration:none">Contact</a>
+      </div>
+    </div>
+    <div>
+      <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9C3F1B;display:block;margin-bottom:16px">Get in touch</span>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:15px">
+        <a href="tel:19284997232" style="color:#17120E;text-decoration:none">1-928-499-7232</a>
+        <a href="mailto:septics@j-s-excavation.com" style="color:#17120E;text-decoration:none">septics@j-s-excavation.com</a>
+        <span style="color:#6B6154">Mon–Sat, daylight hours</span>
+      </div>
+    </div>
+    <div>
+      <span style="font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9C3F1B;display:block;margin-bottom:16px">Credentials</span>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:15px;color:#6B6154">
+        <span>AZ ROC [ license # placeholder ]</span>
+        <span>Bonded &amp; insured</span>
+        <span>Mohave County permitted installer</span>
+      </div>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(23,18,14,.14)">
+    <div style="max-width:1240px;margin:0 auto;padding:18px clamp(20px,5vw,56px);font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#8A8073;display:flex;flex-wrap:wrap;gap:8px 24px">
+      <span>© 2026 J&amp;S Excavation LLC</span>
+      <span style="margin-left:auto">Golden Valley, Arizona</span>
+    </div>
+  </div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showBookingNotice&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Content&quot;},&quot;showStepMeta&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Content&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      showBookingNotice: this.props.showBookingNotice ?? true,
+      showStepMeta: this.props.showStepMeta ?? true
+    };
+  }
+}
+</script>
+</body>
+</html>

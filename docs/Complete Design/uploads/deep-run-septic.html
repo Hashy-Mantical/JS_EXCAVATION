@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Run Septic &amp; Excavation — New systems, drainfield replacement, perc tests</title>
+<meta name="description" content="Septic system installation, drainfield replacement, and perc tests in Carroll, Frederick, and Howard counties. Permit paperwork included.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky:#DEE3E0;
+  --paper:#E7E4DC;
+  --loam:#DCD1B9;
+  --bedrock:#1D1A16;
+  --ink:#17150F;
+  --ink-soft:#5A5449;
+  --pale:#EFECE4;
+  --pale-soft:#A49C8C;
+  --ochre:#A9702F;
+  --clay:#8E4A2E;
+  --gravel:#6E7269;
+  --marker:#00A63F;
+  --rule:rgba(23,21,15,.18);
+  --rule-dark:rgba(239,236,228,.16);
+  --pad:clamp(28px,6vw,72px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%}
+a{color:inherit}
+
+/* ---------- type ---------- */
+.display{
+  font-family:"Archivo",system-ui,sans-serif;
+  font-variation-settings:"wdth" 118,"wght" 800;
+  text-transform:uppercase;
+  letter-spacing:-.015em;
+  line-height:.92;
+  margin:0;
+}
+h1.display{font-size:clamp(40px,8.2vw,104px)}
+h2.display{font-size:clamp(28px,4.4vw,52px)}
+h3{
+  font-family:"Archivo",system-ui,sans-serif;
+  font-variation-settings:"wdth" 108,"wght" 700;
+  font-size:20px;letter-spacing:-.01em;line-height:1.15;margin:0 0 8px;
+}
+.mono{
+  font-family:"IBM Plex Mono",ui-monospace,monospace;
+  font-size:12px;letter-spacing:.11em;text-transform:uppercase;
+}
+.eyebrow{color:var(--marker);display:block;margin-bottom:20px}
+.lede{font-size:clamp(17px,2vw,21px);line-height:1.5;color:var(--ink-soft);max-width:56ch;margin:20px 0 0}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+
+/* ---------- shell ---------- */
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
+.band{padding-top:clamp(64px,9vw,120px);padding-bottom:clamp(64px,9vw,120px);position:relative}
+.band--sky{background:var(--sky);padding-top:0;padding-bottom:0}
+.band--paper{background:var(--paper)}
+.band--loam{background:var(--loam)}
+.band--rock{background:var(--bedrock);color:var(--pale)}
+.band--rock .lede{color:var(--pale-soft)}
+.band--rock .mono{color:var(--pale-soft)}
+.band--rock .eyebrow{color:var(--marker)}
+
+/* ---------- nav ---------- */
+.nav{
+  display:flex;align-items:center;gap:24px;
+  padding-top:20px;padding-bottom:20px;
+  border-bottom:1px solid var(--rule);
+}
+.mark{display:flex;align-items:baseline;gap:10px;text-decoration:none;margin-right:auto}
+.mark b{
+  font-family:"Archivo",sans-serif;font-variation-settings:"wdth" 112,"wght" 800;
+  text-transform:uppercase;letter-spacing:-.01em;font-size:19px;
+}
+.mark span{color:var(--ink-soft)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav a.navlink{text-decoration:none;color:var(--ink-soft);font-size:14px}
+.nav a.navlink:hover{color:var(--ink)}
+.tel{text-decoration:none;font-family:"IBM Plex Mono",monospace;font-size:14px;letter-spacing:.04em}
+.btn{
+  display:inline-block;background:var(--marker);color:#062;color:#04301a;
+  font-family:"Archivo",sans-serif;font-variation-settings:"wdth" 105,"wght" 700;
+  text-transform:uppercase;letter-spacing:.02em;font-size:14px;
+  padding:12px 20px;border:none;border-radius:2px;text-decoration:none;cursor:pointer;
+  transition:transform .15s ease,background .15s ease;
+}
+.btn:hover{background:#00c04a;transform:translateY(-1px)}
+.btn--big{font-size:17px;padding:17px 30px}
+.btn--ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--rule)}
+.btn--ghost:hover{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}
+
+/* ---------- hero ---------- */
+.hero{padding:clamp(48px,7vw,84px) 0 0}
+.hero h1{max-width:14ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:34px;padding-bottom:clamp(36px,5vw,56px)}
+.hero-note{font-size:14px;color:var(--ink-soft)}
+.section-fig{display:block;width:100%}
+
+/* diagram intro animation */
+.d-fade{opacity:0;animation:dFade .7s ease forwards}
+.d-draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:dDraw 1s ease forwards}
+@keyframes dFade{to{opacity:1}}
+@keyframes dDraw{to{stroke-dashoffset:0}}
+
+/* ---------- spec strip ---------- */
+.specs{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--rule)}
+.spec{flex:1 1 180px;padding:18px 22px 18px 0;border-right:1px solid var(--rule)}
+.spec:last-child{border-right:none}
+.spec b{display:block;font-family:"Archivo",sans-serif;font-variation-settings:"wdth" 108,"wght" 700;font-size:26px;line-height:1.1}
+.spec span{color:var(--ink-soft);font-size:13px}
+
+/* ---------- depth rail ---------- */
+.rail{
+  position:fixed;left:20px;top:0;height:100vh;width:96px;z-index:20;
+  display:flex;flex-direction:column;justify-content:center;
+  pointer-events:none;opacity:0;transition:opacity .4s ease;
+}
+.rail.on{opacity:1}
+.rail-line{position:absolute;left:5px;top:14vh;bottom:14vh;width:1px;background:var(--rule)}
+.rail.dark .rail-line{background:var(--rule-dark)}
+.rail-dot{
+  position:absolute;left:0;width:11px;height:11px;border-radius:50%;
+  background:var(--marker);transition:top .25s ease;top:14vh;
+}
+.rail-txt{padding-left:22px}
+.rail-depth{
+  font-family:"Archivo",sans-serif;font-variation-settings:"wdth" 100,"wght" 700;
+  font-size:20px;line-height:1;
+}
+.rail-label{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-top:6px;display:block;max-width:90px}
+.rail.dark .rail-label{color:var(--pale-soft)}
+.rail.dark .rail-depth{color:var(--pale)}
+
+/* ---------- grids ---------- */
+.head{max-width:60ch;margin-bottom:clamp(38px,5vw,60px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--rule)}
+.card{background:var(--paper);padding:30px 28px 34px}
+.card .mono{color:var(--ink-soft);display:block;margin-bottom:14px}
+.card p{font-size:15.5px;color:var(--ink-soft)}
+.card ul{margin:14px 0 0;padding-left:18px;font-size:14.5px;color:var(--ink-soft)}
+.card li{margin-bottom:5px}
+
+/* process */
+.steps{border-top:1px solid var(--rule-dark)}
+.step{
+  display:grid;grid-template-columns:64px 1.1fr 1.6fr;gap:24px;align-items:start;
+  padding:26px 0;border-bottom:1px solid var(--rule-dark);
+}
+.step-n{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--marker);padding-top:5px}
+.step h3{color:var(--pale)}
+.step p{color:var(--pale-soft);font-size:15.5px;margin:0}
+.step .when{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--pale-soft);margin-top:8px;display:block}
+
+/* checklist */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.check{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.check li{
+  padding:15px 0 15px 34px;border-bottom:1px solid var(--rule);position:relative;font-size:16px;
+}
+.check li::before{
+  content:"";position:absolute;left:0;top:22px;width:16px;height:2px;background:var(--marker);
+}
+.callout{background:rgba(23,21,15,.055);padding:26px 28px;border-left:3px solid var(--clay)}
+.callout p{font-size:15.5px;color:var(--ink-soft)}
+.callout p:first-child{color:var(--ink)}
+
+/* coverage */
+.counties{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;padding:0;list-style:none}
+.counties li{
+  font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
+  padding:9px 15px;box-shadow:inset 0 0 0 1px var(--rule);border-radius:2px;
+}
+
+/* faq */
+details{border-bottom:1px solid var(--rule);padding:4px 0}
+summary{
+  cursor:pointer;list-style:none;padding:18px 40px 18px 0;position:relative;
+  font-family:"Archivo",sans-serif;font-variation-settings:"wdth" 106,"wght" 600;font-size:18px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";position:absolute;right:6px;top:16px;font-family:"IBM Plex Mono",monospace;
+  font-size:20px;color:var(--marker);transition:transform .2s ease;
+}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 60px 20px 0;color:var(--ink-soft);font-size:15.5px;max-width:70ch}
+
+/* form */
+.cta-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(36px,6vw,80px);align-items:start}
+.field{margin-bottom:16px}
+label{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--pale-soft);margin-bottom:7px}
+input,select,textarea{
+  width:100%;background:rgba(239,236,228,.06);border:1px solid var(--rule-dark);border-radius:2px;
+  color:var(--pale);font-family:inherit;font-size:16px;padding:13px 14px;
+}
+textarea{resize:vertical;min-height:88px}
+input:focus,select,textarea:focus{outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--marker)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--pale-soft) 50%),linear-gradient(135deg,var(--pale-soft) 50%,transparent 50%);background-position:calc(100% - 20px) 22px,calc(100% - 14px) 22px;background-size:6px 6px;background-repeat:no-repeat}
+select option{background:var(--bedrock)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-note{font-size:13px;color:var(--pale-soft);margin-top:14px}
+.sent{display:none;padding:22px;border:1px solid var(--marker);border-radius:2px;color:var(--pale);font-size:15.5px}
+.sent.on{display:block}
+.big-tel{
+  font-family:"Archivo",sans-serif;font-variation-settings:"wdth" 112,"wght" 800;
+  font-size:clamp(30px,4.6vw,54px);text-decoration:none;display:inline-block;margin:8px 0 6px;letter-spacing:-.02em;
+}
+.big-tel:hover{color:var(--marker)}
+
+/* footer */
+.foot{border-top:1px solid var(--rule-dark);padding:30px 0 44px;display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center}
+.foot .mono{color:var(--pale-soft)}
+.foot .mono:first-child{margin-right:auto}
+
+:focus-visible{outline:2px solid var(--marker);outline-offset:3px;border-radius:2px}
+
+@media (max-width:900px){
+  .rail{display:none}
+  .split,.cta-grid{grid-template-columns:1fr}
+  .step{grid-template-columns:44px 1fr;gap:16px}
+  .step p{grid-column:2}
+  .nav-links{display:none}
+}
+@media (max-width:520px){
+  .row{grid-template-columns:1fr}
+  .spec{border-right:none;border-bottom:1px solid var(--rule);flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .d-fade{opacity:1}
+  .d-draw{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<!-- depth rail -->
+<div class="rail" id="rail" aria-hidden="true">
+  <div class="rail-line"></div>
+  <div class="rail-dot" id="railDot"></div>
+  <div class="rail-txt">
+    <span class="rail-depth" id="railDepth">0'0"</span>
+    <span class="rail-label" id="railLabel">Grade</span>
+  </div>
+</div>
+
+<!-- ============ HERO ============ -->
+<section class="band band--sky" data-depth="0'0&quot;" data-label="Grade">
+  <div class="wrap">
+    <nav class="nav">
+      <a class="mark" href="#top"><b>Deep Run</b><span class="mono">Septic &amp; Excavation</span></a>
+      <div class="nav-links">
+        <a class="navlink" href="#work">What we install</a>
+        <a class="navlink" href="#process">How a job goes</a>
+        <a class="navlink" href="#failing">Failing system?</a>
+        <a class="navlink tel" href="tel:+14105550118">410 555 0118</a>
+      </div>
+      <a class="btn" href="#quote">Book a site visit</a>
+    </nav>
+
+    <div class="hero" id="top">
+      <span class="mono eyebrow">Carroll · Frederick · Howard counties — MDE Lic. SC-11482</span>
+      <h1 class="display">Everything under the yard.</h1>
+      <p class="lede">New septic systems, drainfield replacements, and the perc test that has to come first. We design it, pull the permit, dig it, and hand you the as-built.</p>
+      <div class="hero-actions">
+        <a class="btn btn--big" href="#quote">Book a site visit</a>
+        <a class="btn btn--big btn--ghost" href="#failing">My system is acting up</a>
+        <span class="hero-note">Site visits are free. Fixed price after we see the soil.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== signature: ground cross-section ===== -->
+  <svg class="section-fig" viewBox="0 0 1200 400" role="img" aria-label="Cross-section of a residential septic system: house, sewer line, two-compartment tank, distribution box, and gravel drainfield trench beneath layered soil.">
+    <defs>
+      <pattern id="stipple" width="12" height="12" patternUnits="userSpaceOnUse">
+        <circle cx="3" cy="3" r="1.7" fill="#4a4a44" opacity=".55"/>
+        <circle cx="9" cy="9" r="2.1" fill="#4a4a44" opacity=".4"/>
+        <circle cx="9" cy="2" r="1.2" fill="#4a4a44" opacity=".5"/>
+      </pattern>
+      <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+        <line x1="0" y1="0" x2="0" y2="9" stroke="#17150f" stroke-width="1" opacity=".13"/>
+      </pattern>
+    </defs>
+
+    <!-- sky -->
+    <rect x="0" y="0" width="1200" height="112" fill="#DEE3E0"/>
+
+    <!-- soil horizons -->
+    <g class="d-fade" style="animation-delay:.05s">
+      <rect x="0" y="112" width="1200" height="34" fill="#3A3227"/>
+      <rect x="0" y="146" width="1200" height="96" fill="#A9702F"/>
+      <rect x="0" y="242" width="1200" height="84" fill="#8E4A2E"/>
+      <rect x="0" y="326" width="1200" height="74" fill="#5F6058"/>
+      <rect x="0" y="112" width="1200" height="288" fill="url(#hatch)"/>
+      <line x1="0" y1="112" x2="1200" y2="112" stroke="#17150F" stroke-width="2.5"/>
+      <line x1="0" y1="326" x2="1200" y2="326" stroke="#17150F" stroke-width="1" opacity=".5" stroke-dasharray="7 5"/>
+    </g>
+
+    <!-- house -->
+    <g class="d-fade" style="animation-delay:.15s">
+      <path d="M70 112 V54 L146 16 L222 54 V112 Z" fill="#EFECE4" stroke="#17150F" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect x="128" y="72" width="36" height="40" fill="#3A3227"/>
+      <rect x="182" y="26" width="16" height="26" fill="#17150F"/>
+    </g>
+
+    <!-- sewer line house -> tank -->
+    <path class="d-draw" style="--len:180;animation-delay:.5s" d="M164 152 H330" stroke="#00A63F" stroke-width="9" fill="none" stroke-linecap="round"/>
+
+    <!-- tank -->
+    <g class="d-fade" style="animation-delay:.9s">
+      <rect x="330" y="134" width="238" height="132" rx="4" fill="#EFECE4" stroke="#17150F" stroke-width="2.5"/>
+      <path d="M334 182 H564 V262 H334 Z" fill="#9FB0A6" opacity=".85"/>
+      <line x1="449" y1="134" x2="449" y2="266" stroke="#17150F" stroke-width="2.5"/>
+      <line x1="334" y1="182" x2="564" y2="182" stroke="#17150F" stroke-width="1.5" opacity=".6"/>
+      <!-- risers to grade -->
+      <rect x="360" y="112" width="30" height="24" fill="#EFECE4" stroke="#17150F" stroke-width="2.5"/>
+      <rect x="504" y="112" width="30" height="24" fill="#EFECE4" stroke="#17150F" stroke-width="2.5"/>
+    </g>
+
+    <!-- tank -> d-box -->
+    <path class="d-draw" style="--len:110;animation-delay:1.15s" d="M568 172 H672" stroke="#00A63F" stroke-width="9" fill="none" stroke-linecap="round"/>
+
+    <!-- d-box -->
+    <rect class="d-fade" style="animation-delay:1.4s" x="672" y="150" width="52" height="46" rx="3" fill="#EFECE4" stroke="#17150F" stroke-width="2.5"/>
+
+    <!-- gravel trench -->
+    <g class="d-fade" style="animation-delay:1.55s">
+      <rect x="756" y="148" width="404" height="62" fill="#C8C2B4" stroke="#17150F" stroke-width="2"/>
+      <rect x="756" y="148" width="404" height="62" fill="url(#stipple)"/>
+    </g>
+
+    <!-- lateral -->
+    <path class="d-draw" style="--len:440;animation-delay:1.6s" d="M724 172 H1150" stroke="#00A63F" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <g class="d-fade" style="animation-delay:2.1s">
+      <g stroke="#17150F" stroke-width="2" opacity=".65" stroke-linecap="round">
+        <path d="M800 184 v14"/><path d="M850 184 v14"/><path d="M900 184 v14"/><path d="M950 184 v14"/>
+        <path d="M1000 184 v14"/><path d="M1050 184 v14"/><path d="M1100 184 v14"/>
+      </g>
+    </g>
+
+    <!-- annotation -->
+    <g class="d-fade" style="animation-delay:2.3s" font-family="IBM Plex Mono, monospace" font-size="12.5" letter-spacing="1.4" fill="#17150F">
+      <text x="70" y="105" opacity=".65">GRADE</text>
+      <text x="330" y="292" >1,000 GAL · 2 COMPARTMENT</text>
+      <text x="660" y="222" >D-BOX</text>
+      <text x="756" y="236" >GRAVEL TRENCH · 3 LATERALS × 60 FT</text>
+      <text x="16" y="136" fill="#EFECE4" opacity=".8">O</text>
+      <text x="16" y="200" fill="#EFECE4" opacity=".8">B</text>
+      <text x="16" y="290" fill="#EFECE4" opacity=".8">C</text>
+      <text x="16" y="356" fill="#EFECE4" opacity=".8">R</text>
+    </g>
+  </svg>
+</section>
+
+<!-- ============ WHAT WE INSTALL ============ -->
+<section class="band band--paper" id="work" data-depth="0'6&quot;" data-label="Topsoil stripped">
+  <div class="wrap">
+    <div class="head">
+      <span class="mono eyebrow">What we install</span>
+      <h2 class="display">Four jobs, done by the crew that quoted them.</h2>
+      <p class="lede">No subcontracted excavation, no handoff between the person who walked your lot and the person running the machine.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="mono">01 / New systems</span>
+        <h3>Whole-system installation</h3>
+        <p>Tank, distribution box, and field for new construction or a lot with no system at all. Conventional gravity where the soil allows it, pressure-dosed or sand mound where it doesn't.</p>
+        <ul><li>Concrete or poly tanks, 750–1,500 gal</li><li>Risers brought to grade, always</li><li>As-built drawing at closeout</li></ul>
+      </div>
+      <div class="card">
+        <span class="mono">02 / Replacement</span>
+        <h3>Drainfield replacement</h3>
+        <p>The most common call we get. When a field is saturated past recovery, we build the reserve area, tie it in, and restore the lawn we drove over.</p>
+        <ul><li>Reserve-area build-out</li><li>Old field abandoned to code</li><li>Seed and straw included</li></ul>
+      </div>
+      <div class="card">
+        <span class="mono">03 / Testing</span>
+        <h3>Perc tests &amp; site evaluation</h3>
+        <p>Soil pits, percolation rate, and the county-witnessed testing a permit depends on. Buying land? Get this before you go to settlement, not after.</p>
+        <ul><li>Health-department scheduling</li><li>Deep pit and perc holes</li><li>Written result you can hand a lender</li></ul>
+      </div>
+      <div class="card">
+        <span class="mono">04 / Repairs</span>
+        <h3>Repairs, risers &amp; tie-ins</h3>
+        <p>Crushed line between house and tank, a d-box that settled out of level, a lid buried under eight inches of sod. Small work, same standard.</p>
+        <ul><li>Effluent filters and baffles</li><li>Line locating and repair</li><li>Additions and outbuilding tie-ins</li></ul>
+      </div>
+    </div>
+
+    <div class="specs" style="margin-top:clamp(40px,5vw,64px)">
+      <div class="spec"><b>2004</b><span>Working these three counties since</span></div>
+      <div class="spec"><b>1,900+</b><span>Systems installed and replaced</span></div>
+      <div class="spec"><b>2 yr</b><span>Workmanship warranty, in writing</span></div>
+      <div class="spec"><b>SC-11482</b><span>MDE licensed, bonded, insured</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="band band--rock" id="process" data-depth="3'0&quot;" data-label="Trench depth">
+  <div class="wrap">
+    <div class="head">
+      <span class="mono eyebrow">How a job goes</span>
+      <h2 class="display">Five steps, and the first one decides the other four.</h2>
+      <p class="lede">Nobody can price a system before they know what the soil does with water. Everything below follows from step one.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="step-n">01</span>
+        <div><h3>Perc test and soil evaluation</h3><span class="when">Week 1 · county witnessed</span></div>
+        <p>We open a deep pit to read the soil horizons and run percolation holes. The rate we measure sets the size of your field and rules out the systems your lot can't support.</p>
+      </div>
+      <div class="step">
+        <span class="step-n">02</span>
+        <div><h3>Design and permit</h3><span class="when">Weeks 2–5 · we file it</span></div>
+        <p>We draw the system to the test results and submit to the county health department. You get a fixed price with the approved design — not an estimate with a range on it.</p>
+      </div>
+      <div class="step">
+        <span class="step-n">03</span>
+        <div><h3>Layout, locates and excavation</h3><span class="when">Day 1 on site</span></div>
+        <p>Utilities marked, trees flagged, access route agreed with you before a track touches grass. We stake the field so you can see exactly where it lands.</p>
+      </div>
+      <div class="step">
+        <span class="step-n">04</span>
+        <div><h3>Tank set, field built, backfill</h3><span class="when">Days 1–4</span></div>
+        <p>Tank set and leveled, laterals laid to grade in washed stone, risers brought to the surface. Backfilled, graded, seeded and strawed.</p>
+      </div>
+      <div class="step">
+        <span class="step-n">05</span>
+        <div><h3>Final inspection and as-built</h3><span class="when">Before we invoice</span></div>
+        <p>The county signs off on an open system, then we close it. You get the as-built drawing, the permit, and a note of where every lid sits.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAILING ============ -->
+<section class="band band--loam" id="failing" data-depth="6'0&quot;" data-label="Tank invert">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="mono eyebrow">Failing system?</span>
+        <h2 class="display">What a field looks like on the way out.</h2>
+        <p class="lede" style="margin-bottom:28px">A drainfield rarely quits overnight. If you catch two or three of these, call before it becomes an emergency dig in February.</p>
+        <a class="btn btn--big" href="#quote">Have someone look at it</a>
+      </div>
+      <div>
+        <ul class="check">
+          <li>Soggy or standing water over the field in a dry week</li>
+          <li>A stripe of grass that's greener and taller than the rest of the lawn</li>
+          <li>Drains slowing down at the lowest fixture in the house first</li>
+          <li>Odor near the lids or over the field after heavy rain</li>
+          <li>Backups that return a few weeks after a pump-out</li>
+          <li>Gurgling in the toilet when the washing machine drains</li>
+        </ul>
+        <div class="callout" style="margin-top:26px">
+          <p><strong>One thing worth knowing:</strong></p>
+          <p>Pumping the tank makes a failing field feel fixed for about a month. It isn't a repair — it's a countdown. If a pump-out buys you less time each round, the field is the problem, not the tank.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COVERAGE + FAQ ============ -->
+<section class="band band--paper" data-depth="7'6&quot;" data-label="Undisturbed">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="mono eyebrow">Where we work</span>
+        <h2 class="display">Three counties, three sets of rules.</h2>
+        <p class="lede">Each health department has its own testing season, witness requirements, and reserve-area math. We file in all three every month, so your permit isn't anyone's first attempt.</p>
+        <ul class="counties">
+          <li>Carroll</li><li>Frederick</li><li>Howard</li>
+          <li>Westminster</li><li>Mount Airy</li><li>New Windsor</li><li>Sykesville</li><li>Woodbine</li><li>Union Bridge</li>
+        </ul>
+      </div>
+      <div>
+        <span class="mono eyebrow">Common questions</span>
+        <details><summary>What does a new system cost?</summary>
+          <p>A conventional gravity system on a lot that percs well runs roughly $14,000–$24,000 installed. Sand mounds, pump stations, and pretreatment units go higher because there's more in the ground and more to maintain. You get one fixed number after the soil work — we don't quote septic over the phone, and neither should anyone else.</p></details>
+        <details><summary>How long is my yard torn up?</summary>
+          <p>Three to four days of machine work for a typical replacement, plus a day for grading and seed. The permit is the slow part, not the digging — figure four to eight weeks from perc test to approved design.</p></details>
+        <details><summary>Do I need a perc test to replace a field?</summary>
+          <p>Usually yes. Most replacements have to be sited in the reserve area, and the county wants current soil data before it approves anything there. If your lot was tested recently we'll try to use those results.</p></details>
+        <details><summary>Can I put a driveway or shed over the field?</summary>
+          <p>No. Traffic compacts the soil the field depends on and crushes shallow laterals. Keep vehicles, structures, above-ground pools, and deep-rooted trees off both the field and the reserve area. Lawn is fine. So is a garden bed, as long as you're not tilling deep.</p></details>
+        <details><summary>Do you take financing or work with a builder's schedule?</summary>
+          <p>Yes to both. We invoice in three draws for full installations, and we're used to sequencing around framing and final grade so the field goes in after the heavy machinery is done crossing the lot.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="band band--rock" id="quote" data-depth="9'0&quot;" data-label="Bedrock">
+  <div class="wrap">
+    <div class="cta-grid">
+      <div>
+        <span class="mono eyebrow">Book a site visit</span>
+        <h2 class="display">Tell us the address.<br>We'll walk the lot.</h2>
+        <p class="lede">Free, about forty minutes, no obligation. You'll leave the conversation knowing what your lot can support and what it's likely to cost.</p>
+        <div style="margin-top:34px">
+          <span class="mono">Or just call</span><br>
+          <a class="big-tel" href="tel:+14105550118">410 555 0118</a>
+          <p class="mono" style="opacity:.8">Mon–Fri 6:30a–5p · Sat mornings · Emergency line after hours</p>
+        </div>
+      </div>
+
+      <div>
+        <form id="visitForm" novalidate>
+          <div class="row">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+          </div>
+          <div class="field"><label for="addr">Property address</label><input id="addr" name="addr" type="text" autocomplete="street-address" required></div>
+          <div class="row">
+            <div class="field"><label for="county">County</label>
+              <select id="county" name="county">
+                <option>Carroll</option><option>Frederick</option><option>Howard</option><option>Not sure</option>
+              </select></div>
+            <div class="field"><label for="need">What you need</label>
+              <select id="need" name="need">
+                <option>New system — new construction</option>
+                <option>Drainfield replacement</option>
+                <option>Perc test / buying land</option>
+                <option>Repair or something's wrong</option>
+                <option>Not sure yet</option>
+              </select></div>
+          </div>
+          <div class="field"><label for="notes">Anything we should know</label><textarea id="notes" name="notes" placeholder="Age of the system, what it's doing, whether you have the old permit…"></textarea></div>
+          <button class="btn btn--big" type="submit">Request a site visit</button>
+          <p class="form-note">We answer within one business day. We don't sell or share your information.</p>
+        </form>
+        <div class="sent" id="sent" role="status">
+          <strong>Request received.</strong> We'll call the number you gave us within one business day to set a time. If it's an active backup, call 410 555 0118 now instead of waiting on us.
+        </div>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span class="mono">Deep Run Septic &amp; Excavation · Westminster, MD</span>
+      <span class="mono">MDE Lic. SC-11482</span>
+      <span class="mono">Bonded &amp; insured</span>
+      <span class="mono">© 2026</span>
+    </div>
+  </div>
+</section>
+
+<script>
+// --- depth rail ---
+(function(){
+  var rail=document.getElementById('rail'),dot=document.getElementById('railDot'),
+      dep=document.getElementById('railDepth'),lab=document.getElementById('railLabel'),
+      sections=[].slice.call(document.querySelectorAll('[data-depth]'));
+
+  function update(){
+    var y=window.scrollY, vh=window.innerHeight, doc=document.body.scrollHeight-vh;
+    rail.classList.toggle('on', y>vh*0.55);
+    var pct=Math.min(1,Math.max(0,y/doc));
+    dot.style.top='calc(14vh + '+(pct*72)+'vh)';
+    var cur=sections[0];
+    sections.forEach(function(s){ if(s.getBoundingClientRect().top<=vh*0.4) cur=s; });
+    dep.textContent=cur.dataset.depth;
+    lab.textContent=cur.dataset.label;
+    rail.classList.toggle('dark', cur.classList.contains('band--rock'));
+  }
+  var tick=false;
+  window.addEventListener('scroll',function(){
+    if(!tick){requestAnimationFrame(function(){update();tick=false});tick=true}
+  },{passive:true});
+  window.addEventListener('resize',update); update();
+})();
+
+// --- form ---
+document.getElementById('visitForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var required=this.querySelectorAll('[required]'), ok=true;
+  required.forEach(function(f){
+    if(!f.value.trim()){ f.style.borderColor='#C4553A'; ok=false; }
+    else { f.style.borderColor=''; }
+  });
+  if(!ok) return;
+  this.style.display='none';
+  document.getElementById('sent').classList.add('on');
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #faf6ef;
+  color: #17120e;
+  font-family: "Instrument Sans", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: #9c3f1b;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #17120e;
+}
+
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] .faq-plus {
+  transform: rotate(45deg);
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 16px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #e4a11b;
+  outline-offset: 1px;
+}
+
+[style-hover] {
+  transition: background 0.15s ease, box-shadow 0.15s ease, color 0.15s ease;
+}
+
+[style-hover*="background:#F2B033"]:hover,
+[style-hover*="background:#f2b033"]:hover {
+  background: #f2b033 !important;
+}
+
+[style-hover*="background:#241C15"]:hover,
+[style-hover*="background:#241c15"]:hover {
+  background: #241c15 !important;
+}
+
+[style-hover*="box-shadow:inset 0 0 0 1.5px #17120E"]:hover,
+[style-hover*="box-shadow:inset 0 0 0 1.5px #17120e"]:hover {
+  box-shadow: inset 0 0 0 1.5px #17120e !important;
+}
+
+[style-hover*="box-shadow:inset 0 0 0 1.5px #FAF6EF"]:hover,
+[style-hover*="box-shadow:inset 0 0 0 1.5px #faf6ef"]:hover {
+  box-shadow: inset 0 0 0 1.5px #faf6ef !important;
+}
+
+[style-hover*="color:#9C3F1B"]:hover,
+[style-hover*="color:#9c3f1b"]:hover {
+  color: #9c3f1b !important;
+}
+
+[hidden] {
+  display: none !important;
+}
